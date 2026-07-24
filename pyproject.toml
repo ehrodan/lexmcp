@@ -123,5 +123,5 @@ dev = [
     "respx>=0.22.0",
     "pytest-asyncio>=0.23",
     "pytest-cov>=7.1.0",
-    "types-python-dateutil>=2.9.0.20260518",
+    "types-python-dateutil>=2.9.0.20260716",
 ]

@@ -56,7 +56,7 @@ dependencies = [
     "cachetools>=7.0.5",
     "aiolimiter>=1.2.1",
     "structlog>=25.5.0",
-    "typer>=0.25.1",
+    "typer>=0.27.0",
     "workalendar>=17.0.0",
 ]
 

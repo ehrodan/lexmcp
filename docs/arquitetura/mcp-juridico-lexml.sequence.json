@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "diagram_type": "sequence",
+  "meta": {
+    "title": "UML — Pesquisa LexML com Falha Segura",
+    "subtitle": "Validação CQL, cache, SRU/XML e detecção de challenge HTML",
+    "output": "mcp-juridico-lexml-uml.html",
+    "viewBox": [920, 840]
+  },
+  "participants": [
+    { "id": "agent", "type": "external", "label": "Agente", "sublabel": "cliente MCP" },
+    { "id": "mcp", "type": "backend", "label": "FastMCP", "sublabel": "dispatcher" },
+    { "id": "tool", "type": "backend", "label": "LexML Tool", "sublabel": "contrato" },
+    { "id": "guard", "type": "security", "label": "CQL Guard", "sublabel": "whitelist" },
+    { "id": "cache", "type": "database", "label": "TTL Cache", "sublabel": "900 s" },
+    { "id": "portal", "type": "external", "label": "LexML SRU", "sublabel": "Senado" },
+    { "id": "parser", "type": "backend", "label": "XML Parser", "sublabel": "Dublin Core" }
+  ],
+  "segments": [
+    { "from": 150, "to": 305, "label": "01 / CONTRATO" },
+    { "from": 315, "to": 510, "label": "02 / FONTE OFICIAL" },
+    { "from": 520, "to": 735, "label": "03 / FAIL CLOSED" }
+  ],
+  "messages": [
+    { "from": "agent", "to": "mcp", "y": 180, "label": "pesquisar_lexml(...)" , "variant": "emphasis" },
+    { "from": "mcp", "to": "tool", "y": 218, "label": "validar argumentos", "variant": "emphasis" },
+    { "from": "tool", "to": "guard", "y": 258, "label": "montar CQL", "variant": "security" },
+    { "from": "guard", "to": "tool", "y": 296, "label": "CQL escapada", "variant": "return" },
+    { "from": "tool", "to": "cache", "y": 344, "label": "buscar chave", "variant": "default" },
+    { "from": "cache", "to": "tool", "y": 382, "label": "miss", "variant": "return" },
+    { "from": "tool", "to": "portal", "y": 430, "label": "GET searchRetrieve", "variant": "emphasis" },
+    { "from": "portal", "to": "tool", "y": 476, "label": "XML ou HTML", "variant": "return" },
+    { "from": "tool", "to": "parser", "y": 535, "label": "validar envelope", "variant": "security" },
+    { "from": "parser", "to": "tool", "y": 581, "label": "metadados / erro", "variant": "return", "note": "HTML de segurança nunca vira lista vazia" },
+    { "from": "tool", "to": "cache", "y": 627, "label": "cachear sucesso", "variant": "dashed" },
+    { "from": "tool", "to": "mcp", "y": 674, "label": "URN + ementa + aviso", "variant": "return" },
+    { "from": "mcp", "to": "agent", "y": 716, "label": "resultado estruturado", "variant": "return" }
+  ],
+  "activations": [
+    { "participant": "mcp", "from": 174, "to": 722, "type": "backend" },
+    { "participant": "tool", "from": 212, "to": 684, "type": "backend" },
+    { "participant": "guard", "from": 252, "to": 302, "type": "security" },
+    { "participant": "cache", "from": 338, "to": 390, "type": "database" },
+    { "participant": "portal", "from": 424, "to": 484, "type": "external" },
+    { "participant": "parser", "from": 529, "to": 589, "type": "backend" }
+  ],
+  "cards": [
+    { "dot": "cyan", "title": "Happy path", "items": ["CQL limitada a índices conhecidos", "Resposta SRU vira schema normalizado", "URN aponta para o resolvedor oficial"] },
+    { "dot": "rose", "title": "Fail closed", "items": ["Challenge HTML gera JuridicoAPIError", "Diagnóstico SRU não vira zero resultados", "Vigência exige confirmação na fonte competente"] },
+    { "dot": "orange", "title": "Operação", "items": ["Rate limit de 2 req/s", "Retry apenas em rede, 429 e 5xx", "Cache reduz pressão sobre o portal"] }
+  ]
+}

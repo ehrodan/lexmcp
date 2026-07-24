@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "MCP Jurídico Brasil — Arquitetura v0.2",
+    "subtitle": "Processos, LexML e automação segura com fontes oficiais",
+    "output": "mcp-juridico-arquitetura.html",
+    "viewBox": [1160, 820]
+  },
+  "components": [
+    { "id": "agent", "type": "external", "label": "Cliente MCP", "sublabel": "Claude · GPT · IDE", "pos": [40, 315], "size": [140, 66] },
+    { "id": "server", "type": "backend", "label": "FastMCP Server", "sublabel": "stdio / HTTP", "pos": [250, 315], "size": [150, 66], "tag": "v0.2" },
+    { "id": "policy", "type": "security", "label": "Políticas Jurídicas", "sublabel": "sigilo · LGPD · gate DJe", "pos": [250, 105], "size": [180, 70], "tag": "fail closed" },
+    { "id": "tools", "type": "backend", "label": "Tools Processuais", "sublabel": "processo · prazo · DJe", "pos": [500, 245], "size": [170, 70] },
+    { "id": "lexml", "type": "backend", "label": "Adaptador LexML", "sublabel": "CQL · SRU · XML DC", "pos": [500, 390], "size": [170, 70], "tag": "HTML guard" },
+    { "id": "automation", "type": "messagebus", "label": "Ciclo RPA", "sublabel": "lote · dedupe · semáforo", "pos": [500, 555], "size": [170, 70], "tag": "read only" },
+    { "id": "http", "type": "backend", "label": "HTTP Resiliente", "sublabel": "retry · rate limit · cache", "pos": [750, 245], "size": [170, 70] },
+    { "id": "snapshots", "type": "database", "label": "Snapshots", "sublabel": "memória + JSON atômico", "pos": [750, 555], "size": [170, 70] },
+    { "id": "calendar", "type": "database", "label": "Calendário Forense", "sublabel": "CPC · feriados · recesso", "pos": [750, 90], "size": [170, 70] },
+    { "id": "datajud", "type": "external", "label": "DataJud CNJ", "sublabel": "91+ tribunais", "pos": [990, 247], "size": [140, 66] },
+    { "id": "lexml_portal", "type": "external", "label": "LexML Brasil", "sublabel": "SRU + URN resolver", "pos": [990, 392], "size": [140, 66] },
+    { "id": "dje", "type": "external", "label": "API Comunica", "sublabel": "DJe · OAuth2", "pos": [990, 90], "size": [140, 66] }
+  ],
+  "boundaries": [
+    { "kind": "region", "label": "MCP Jurídico Brasil — domínio confiável", "wraps": ["server", "policy", "tools", "lexml", "automation", "http", "snapshots", "calendar"] },
+    { "kind": "security-group", "label": "Ações jurídicas controladas", "wraps": ["policy", "tools"] }
+  ],
+  "connections": [
+    { "from": "agent", "to": "server", "label": "MCP", "variant": "emphasis" },
+    { "from": "server", "to": "tools", "variant": "emphasis", "route": "orthogonal-h" },
+    { "from": "server", "to": "lexml", "route": "orthogonal-h" },
+    { "from": "server", "to": "automation", "variant": "dashed", "route": "orthogonal-h" },
+    { "from": "policy", "to": "tools", "label": "gate", "variant": "security", "fromSide": "right", "toSide": "top", "route": "orthogonal-h", "labelDy": -8 },
+    { "from": "tools", "to": "http", "variant": "emphasis" },
+    { "from": "http", "to": "datajud", "label": "HTTPS", "variant": "emphasis" },
+    { "from": "lexml", "to": "lexml_portal", "label": "SRU/XML", "variant": "emphasis" },
+    { "from": "automation", "to": "snapshots", "label": "checkpoint", "variant": "dashed" },
+    { "from": "tools", "to": "snapshots", "variant": "dashed", "fromSide": "bottom", "toSide": "top", "route": "orthogonal-v" },
+    { "from": "tools", "to": "calendar", "variant": "default", "fromSide": "top", "toSide": "bottom", "route": "orthogonal-v" },
+    { "from": "tools", "to": "dje", "label": "OAuth2", "variant": "security", "fromSide": "top", "toSide": "left", "via": [[585, 200], [960, 200], [960, 123]], "labelAt": [790, 190] }
+  ],
+  "cards": [
+    { "dot": "cyan", "title": "Caminho principal", "items": ["Cliente → FastMCP → tools → HTTP → DataJud", "LexML usa cliente XML dedicado com cache e rate limit"] },
+    { "dot": "rose", "title": "Segurança jurídica", "items": ["Sigilo bloqueia antes do retorno", "DJe escreve somente com gate duplo", "RPA nunca confirma leitura de intimação"] },
+    { "dot": "emerald", "title": "Resiliência", "items": ["Snapshots atômicos e nomes sanitizados", "Lote deduplicado com falha isolada", "Challenge HTML do LexML vira erro explícito"] }
+  ]
+}

@@ -1,0 +1,55 @@
+"""Configuração de runtime do mcp-juridico-brasil."""
+
+from pydantic_settings import BaseSettings, SettingsConfigDict
+
+
+class Settings(BaseSettings):
+    """Configurações carregadas de variáveis de ambiente ou arquivo .env."""
+
+    # Ambiente
+    juridico_env: str = "development"
+    juridico_log_level: str = "INFO"
+
+    # HTTP
+    juridico_cache_ttl: int = 300
+    juridico_rate_limit: int = 5
+    juridico_http_timeout: float = 30.0
+    juridico_max_retries: int = 3
+
+    # LexML Brasil (SRU/CQL - metadados legislativos e juridicos)
+    lexml_base_url: str = "https://www.lexml.gov.br/busca/SRU"
+    lexml_resolver_base_url: str = "https://www.lexml.gov.br/urn/"
+    lexml_cache_ttl: int = 900
+    lexml_rate_limit: int = 2
+
+    # Corpus jurídico local (SQLite + embedding determinístico)
+    juridico_corpus_db: str = "data/corpus_juridico.sqlite3"
+    juridico_embedding_dimensions: int = 384
+    juridico_visual_law_dir: str = "data/visual-law"
+    juridico_documentos_dir: str = "data/documentos"
+
+    # DataJud CNJ (Fase 1)
+    # Chave pública divulgada pelo próprio CNJ na wiki oficial do DataJud.
+    # Não é credencial privada - qualquer usuário pode obtê-la sem cadastro.
+    # ATENÇÃO: as credenciais das Fases 3/4 (juridico_provider_api_key,
+    # dje_client_id, dje_client_secret) são PRIVADAS e NÃO devem ter default.
+    # Ao rotacionar, definir DATAJUD_API_KEY no ambiente e remover este default.
+    datajud_api_key: str = "cDZHYzlZa0JadVREZDJCendQbXY6SkJlTzNjLV9TRENyQk1RdnFKZGRQdw=="
+    datajud_base_url: str = "https://api-publica.datajud.cnj.jus.br"
+
+    # Provider comercial (Fase 3 - opcional)
+    # Valores aceitos: "judit" | "escavador" | "trackjud" | "" (desabilitado)
+    juridico_provider_comercial: str = ""
+    juridico_provider_api_key: str = ""
+
+    # Domicílio Judicial Eletrônico (Fase 4 - opcional)
+    dje_client_id: str = ""
+    dje_client_secret: str = ""
+    dje_behalf_of_cpf: str = ""
+
+    model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8")
+
+
+settings = Settings()
+
+__all__ = ["Settings", "settings"]

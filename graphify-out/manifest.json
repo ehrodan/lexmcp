@@ -1,0 +1,412 @@
+{
+  "docs/arquitetura/mcp-juridico-lexml.sequence.json": {
+    "mtime": 1784573969.2312782,
+    "ast_hash": "c2550257215021c2753ec31a98436ce5",
+    "semantic_hash": "c2550257215021c2753ec31a98436ce5"
+  },
+  "docs/arquitetura/mcp-juridico.architecture.json": {
+    "mtime": 1784574013.211609,
+    "ast_hash": "09861d0babcd18f578c614d042ee9cb1",
+    "semantic_hash": "09861d0babcd18f578c614d042ee9cb1"
+  },
+  "pyproject.toml": {
+    "mtime": 1784573810.3480284,
+    "ast_hash": "99bfec2b68a7d1b409dd64cb1eb37b2e",
+    "semantic_hash": "99bfec2b68a7d1b409dd64cb1eb37b2e"
+  },
+  "scripts/check_release_metadata.py": {
+    "mtime": 1784572434.2219672,
+    "ast_hash": "5522f455ca6a38be56e128c50ca4fb09",
+    "semantic_hash": "5522f455ca6a38be56e128c50ca4fb09"
+  },
+  "server.json": {
+    "mtime": 1784573810.348984,
+    "ast_hash": "ca889191a47dbd8cbccff1727f041e29",
+    "semantic_hash": "ca889191a47dbd8cbccff1727f041e29"
+  },
+  "src/mcp_juridico_brasil/__init__.py": {
+    "mtime": 1784573810.3466363,
+    "ast_hash": "4785d5d7fa5ec4996fc4b72e5c16ed35",
+    "semantic_hash": "4785d5d7fa5ec4996fc4b72e5c16ed35"
+  },
+  "src/mcp_juridico_brasil/_core/__init__.py": {
+    "mtime": 1784572434.224829,
+    "ast_hash": "3dcba865dfe85805470555321c2e9111",
+    "semantic_hash": "3dcba865dfe85805470555321c2e9111"
+  },
+  "src/mcp_juridico_brasil/_core/config.py": {
+    "mtime": 1784573613.6118143,
+    "ast_hash": "9f1e43915d7097448bb078e0e377c633",
+    "semantic_hash": "9f1e43915d7097448bb078e0e377c633"
+  },
+  "src/mcp_juridico_brasil/_core/errors.py": {
+    "mtime": 1784573613.6118143,
+    "ast_hash": "de9e844e6278f8a22551e169c7ea861b",
+    "semantic_hash": "de9e844e6278f8a22551e169c7ea861b"
+  },
+  "src/mcp_juridico_brasil/_core/http.py": {
+    "mtime": 1784572434.2268367,
+    "ast_hash": "cecaedfc10431df8bde40b57bffd0f71",
+    "semantic_hash": "cecaedfc10431df8bde40b57bffd0f71"
+  },
+  "src/mcp_juridico_brasil/_core/logging.py": {
+    "mtime": 1784572434.2268367,
+    "ast_hash": "7dfa5e5ff38ad4f711266a244fb4b846",
+    "semantic_hash": "7dfa5e5ff38ad4f711266a244fb4b846"
+  },
+  "src/mcp_juridico_brasil/automacao/__init__.py": {
+    "mtime": 1784573768.124684,
+    "ast_hash": "03abcf6341e0d8618861c02ea1f98dcb",
+    "semantic_hash": "03abcf6341e0d8618861c02ea1f98dcb"
+  },
+  "src/mcp_juridico_brasil/automacao/tools.py": {
+    "mtime": 1784574395.0920177,
+    "ast_hash": "573dde4382beb32ea4420993caa86661",
+    "semantic_hash": "573dde4382beb32ea4420993caa86661"
+  },
+  "src/mcp_juridico_brasil/cli.py": {
+    "mtime": 1784572434.2277112,
+    "ast_hash": "18352ed9f7a31eae1868e8afdedbf8a0",
+    "semantic_hash": "18352ed9f7a31eae1868e8afdedbf8a0"
+  },
+  "src/mcp_juridico_brasil/comercial/__init__.py": {
+    "mtime": 1784572434.2289352,
+    "ast_hash": "942b203d29a80481058e03f3afab5ba5",
+    "semantic_hash": "942b203d29a80481058e03f3afab5ba5"
+  },
+  "src/mcp_juridico_brasil/comercial/providers.py": {
+    "mtime": 1784572434.2289352,
+    "ast_hash": "afc196ee79ba48c3e76a5c9869d1991a",
+    "semantic_hash": "afc196ee79ba48c3e76a5c9869d1991a"
+  },
+  "src/mcp_juridico_brasil/comercial/registry.py": {
+    "mtime": 1784572434.2299433,
+    "ast_hash": "81433716c7ba5c3224072c6e86f774bc",
+    "semantic_hash": "81433716c7ba5c3224072c6e86f774bc"
+  },
+  "src/mcp_juridico_brasil/comercial/webhook.py": {
+    "mtime": 1784572434.2299433,
+    "ast_hash": "f3c1eeb993512628953a04213957c2d2",
+    "semantic_hash": "f3c1eeb993512628953a04213957c2d2"
+  },
+  "src/mcp_juridico_brasil/datajud/__init__.py": {
+    "mtime": 1784572434.2309432,
+    "ast_hash": "ab76312a4e2752c84bb69ba691a37694",
+    "semantic_hash": "ab76312a4e2752c84bb69ba691a37694"
+  },
+  "src/mcp_juridico_brasil/datajud/client.py": {
+    "mtime": 1784572434.2405736,
+    "ast_hash": "6605a2035ac1cc44e26e2e27fb468c81",
+    "semantic_hash": "6605a2035ac1cc44e26e2e27fb468c81"
+  },
+  "src/mcp_juridico_brasil/datajud/provider.py": {
+    "mtime": 1784572434.2415535,
+    "ast_hash": "60080f3b17f8b1a62d1e97ec54846d4d",
+    "semantic_hash": "60080f3b17f8b1a62d1e97ec54846d4d"
+  },
+  "src/mcp_juridico_brasil/datajud/tribunais.py": {
+    "mtime": 1784572434.2415535,
+    "ast_hash": "52f0570d92f3ffffe8e1df0b225f01f8",
+    "semantic_hash": "52f0570d92f3ffffe8e1df0b225f01f8"
+  },
+  "src/mcp_juridico_brasil/dje/__init__.py": {
+    "mtime": 1784572434.243661,
+    "ast_hash": "555434c7c2b02158f5612ae7e5a82b54",
+    "semantic_hash": "555434c7c2b02158f5612ae7e5a82b54"
+  },
+  "src/mcp_juridico_brasil/dje/client.py": {
+    "mtime": 1784572434.2457898,
+    "ast_hash": "7e6cf161df34d91f32f38492ced6f77a",
+    "semantic_hash": "7e6cf161df34d91f32f38492ced6f77a"
+  },
+  "src/mcp_juridico_brasil/dje/provider.py": {
+    "mtime": 1784572434.2457898,
+    "ast_hash": "3a14ef7055e3f135ee751fe7d9481c7d",
+    "semantic_hash": "3a14ef7055e3f135ee751fe7d9481c7d"
+  },
+  "src/mcp_juridico_brasil/dje/schemas.py": {
+    "mtime": 1784572434.247195,
+    "ast_hash": "23ebb0f86f5a4d4740a3d08e5c40e4ac",
+    "semantic_hash": "23ebb0f86f5a4d4740a3d08e5c40e4ac"
+  },
+  "src/mcp_juridico_brasil/dje/tools.py": {
+    "mtime": 1784572434.2483044,
+    "ast_hash": "6f7b530b1a6daed48e03b2381babe951",
+    "semantic_hash": "6f7b530b1a6daed48e03b2381babe951"
+  },
+  "src/mcp_juridico_brasil/lexml/__init__.py": {
+    "mtime": 1784573739.051958,
+    "ast_hash": "f2cb823e9611f8d8ad7b2383c895b58c",
+    "semantic_hash": "f2cb823e9611f8d8ad7b2383c895b58c"
+  },
+  "src/mcp_juridico_brasil/lexml/client.py": {
+    "mtime": 1784573739.051958,
+    "ast_hash": "78df1d9eb6e33be65fc998f1654de411",
+    "semantic_hash": "78df1d9eb6e33be65fc998f1654de411"
+  },
+  "src/mcp_juridico_brasil/lexml/schemas.py": {
+    "mtime": 1784573739.051958,
+    "ast_hash": "186bb84dac545b816e6703e541a8fc22",
+    "semantic_hash": "186bb84dac545b816e6703e541a8fc22"
+  },
+  "src/mcp_juridico_brasil/lexml/tools.py": {
+    "mtime": 1784573739.051958,
+    "ast_hash": "fe4fe8f276814806d4485852585a41db",
+    "semantic_hash": "fe4fe8f276814806d4485852585a41db"
+  },
+  "src/mcp_juridico_brasil/monitoramento/__init__.py": {
+    "mtime": 1784572434.2486055,
+    "ast_hash": "6799463d29591eee4e18c795c5c5afe2",
+    "semantic_hash": "6799463d29591eee4e18c795c5c5afe2"
+  },
+  "src/mcp_juridico_brasil/monitoramento/store.py": {
+    "mtime": 1784573613.6118143,
+    "ast_hash": "8a81325bbcda82998fddf4cbd315a963",
+    "semantic_hash": "8a81325bbcda82998fddf4cbd315a963"
+  },
+  "src/mcp_juridico_brasil/monitoramento/tools.py": {
+    "mtime": 1784573613.6171432,
+    "ast_hash": "2733178e476d490f93e4c85eb0d78d68",
+    "semantic_hash": "2733178e476d490f93e4c85eb0d78d68"
+  },
+  "src/mcp_juridico_brasil/movimentacoes/__init__.py": {
+    "mtime": 1784572434.2505019,
+    "ast_hash": "4d1862f17179f3cb9eba606c6e184556",
+    "semantic_hash": "4d1862f17179f3cb9eba606c6e184556"
+  },
+  "src/mcp_juridico_brasil/movimentacoes/tools.py": {
+    "mtime": 1784572434.251666,
+    "ast_hash": "6f2f6358a9ba5991deb2b0a819b94e5c",
+    "semantic_hash": "6f2f6358a9ba5991deb2b0a819b94e5c"
+  },
+  "src/mcp_juridico_brasil/prazo/__init__.py": {
+    "mtime": 1784572434.2528868,
+    "ast_hash": "f5766196c58626e8985d704d7091ec63",
+    "semantic_hash": "f5766196c58626e8985d704d7091ec63"
+  },
+  "src/mcp_juridico_brasil/prazo/calendario.py": {
+    "mtime": 1784572434.2538948,
+    "ast_hash": "a36ec041675ce41665190f8d41b5f826",
+    "semantic_hash": "a36ec041675ce41665190f8d41b5f826"
+  },
+  "src/mcp_juridico_brasil/prazo/tools.py": {
+    "mtime": 1784572434.254895,
+    "ast_hash": "90faf8e7323e0d1bfe1427252ce4957c",
+    "semantic_hash": "90faf8e7323e0d1bfe1427252ce4957c"
+  },
+  "src/mcp_juridico_brasil/processo/__init__.py": {
+    "mtime": 1784572434.2554493,
+    "ast_hash": "122279a35638c7f506525aed8e4ff553",
+    "semantic_hash": "122279a35638c7f506525aed8e4ff553"
+  },
+  "src/mcp_juridico_brasil/processo/tools.py": {
+    "mtime": 1784573613.6165147,
+    "ast_hash": "28121b1bdcce348a64a537c954fe4428",
+    "semantic_hash": "28121b1bdcce348a64a537c954fe4428"
+  },
+  "src/mcp_juridico_brasil/resumo/__init__.py": {
+    "mtime": 1784572434.2587056,
+    "ast_hash": "b83f0f79c0d5f3d5644f04a05454eea4",
+    "semantic_hash": "b83f0f79c0d5f3d5644f04a05454eea4"
+  },
+  "src/mcp_juridico_brasil/resumo/tools.py": {
+    "mtime": 1784572434.2587056,
+    "ast_hash": "770cc3eeb4a8d949a6eb53cc0bbb65e5",
+    "semantic_hash": "770cc3eeb4a8d949a6eb53cc0bbb65e5"
+  },
+  "src/mcp_juridico_brasil/server.py": {
+    "mtime": 1784573810.345637,
+    "ast_hash": "1ee4b9eb38c97c3f798d1f3c4647cd9d",
+    "semantic_hash": "1ee4b9eb38c97c3f798d1f3c4647cd9d"
+  },
+  "src/mcp_juridico_brasil/shared/__init__.py": {
+    "mtime": 1784572434.2617044,
+    "ast_hash": "8a470bcd706fcf3b67df83bfbb0295f1",
+    "semantic_hash": "8a470bcd706fcf3b67df83bfbb0295f1"
+  },
+  "src/mcp_juridico_brasil/shared/schemas.py": {
+    "mtime": 1784572434.2623959,
+    "ast_hash": "d50049b9e1ba8aaa00ed088e4b27e204",
+    "semantic_hash": "d50049b9e1ba8aaa00ed088e4b27e204"
+  },
+  "src/mcp_juridico_brasil/shared/validators.py": {
+    "mtime": 1784572434.2635465,
+    "ast_hash": "b51dba0968f352adf086402f96a02e91",
+    "semantic_hash": "b51dba0968f352adf086402f96a02e91"
+  },
+  "tests/__init__.py": {
+    "mtime": 1784572434.2645428,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "tests/test_automacao.py": {
+    "mtime": 1784573882.530156,
+    "ast_hash": "c659439d5e2cf927365422348dc5ea09",
+    "semantic_hash": "c659439d5e2cf927365422348dc5ea09"
+  },
+  "tests/test_comercial_providers.py": {
+    "mtime": 1784572434.265545,
+    "ast_hash": "6768081fbf4f2ab3b2c6ef686aebd4c7",
+    "semantic_hash": "6768081fbf4f2ab3b2c6ef686aebd4c7"
+  },
+  "tests/test_comercial_registry.py": {
+    "mtime": 1784572434.268544,
+    "ast_hash": "41ba054dc3e37c4ea22fa11992cac83c",
+    "semantic_hash": "41ba054dc3e37c4ea22fa11992cac83c"
+  },
+  "tests/test_comercial_webhook.py": {
+    "mtime": 1784572434.2724416,
+    "ast_hash": "618b3b6680514581d5707308fe17db58",
+    "semantic_hash": "618b3b6680514581d5707308fe17db58"
+  },
+  "tests/test_datajud_client.py": {
+    "mtime": 1784572434.273447,
+    "ast_hash": "f3a123809d82b8a276e451f1b89ff4a4",
+    "semantic_hash": "f3a123809d82b8a276e451f1b89ff4a4"
+  },
+  "tests/test_dje.py": {
+    "mtime": 1784572434.2744427,
+    "ast_hash": "3e6140a0ca50b92c42ca53474813271a",
+    "semantic_hash": "3e6140a0ca50b92c42ca53474813271a"
+  },
+  "tests/test_lexml.py": {
+    "mtime": 1784573882.530156,
+    "ast_hash": "4316a244406abc9d144ef2ff7a2ee49d",
+    "semantic_hash": "4316a244406abc9d144ef2ff7a2ee49d"
+  },
+  "tests/test_monitoramento_store.py": {
+    "mtime": 1784573882.5343175,
+    "ast_hash": "3698d6a47bf10ed7700bfcf8716c09f8",
+    "semantic_hash": "3698d6a47bf10ed7700bfcf8716c09f8"
+  },
+  "tests/test_prazo_calendario.py": {
+    "mtime": 1784572434.2763126,
+    "ast_hash": "87716df35550493be6c8cd85954ac2c2",
+    "semantic_hash": "87716df35550493be6c8cd85954ac2c2"
+  },
+  "tests/test_smoke.py": {
+    "mtime": 1784573882.530156,
+    "ast_hash": "c92f6068beb0a313126a6421ccf91d7b",
+    "semantic_hash": "c92f6068beb0a313126a6421ccf91d7b"
+  },
+  "tests/test_tools.py": {
+    "mtime": 1784572434.2777314,
+    "ast_hash": "8c79e2b4d78ff98ba7249105ff07ee63",
+    "semantic_hash": "8c79e2b4d78ff98ba7249105ff07ee63"
+  },
+  "tests/test_validators.py": {
+    "mtime": 1784572434.2787385,
+    "ast_hash": "35c64e5aa0b3f28df2e6b4eeb27c30ca",
+    "semantic_hash": "35c64e5aa0b3f28df2e6b4eeb27c30ca"
+  },
+  ".github/ISSUE_TEMPLATE/bug_report.yml": {
+    "mtime": 1784572434.1999104,
+    "ast_hash": "bee3251019f1eb54362135c5b3b0c59e",
+    "semantic_hash": "bee3251019f1eb54362135c5b3b0c59e"
+  },
+  ".github/ISSUE_TEMPLATE/feature_request.yml": {
+    "mtime": 1784572434.1999104,
+    "ast_hash": "7358b35788e90bcee140ec1b8c497913",
+    "semantic_hash": "7358b35788e90bcee140ec1b8c497913"
+  },
+  ".github/PULL_REQUEST_TEMPLATE.md": {
+    "mtime": 1784572434.1999104,
+    "ast_hash": "b4af6e084d40629478e55df758664fc0",
+    "semantic_hash": "b4af6e084d40629478e55df758664fc0"
+  },
+  ".github/dependabot.yml": {
+    "mtime": 1784572434.2009108,
+    "ast_hash": "16838c5ba9dd08674d7e52237d0e5235",
+    "semantic_hash": "16838c5ba9dd08674d7e52237d0e5235"
+  },
+  ".github/workflows/ci.yml": {
+    "mtime": 1784572434.2019103,
+    "ast_hash": "9bab146d747474074d7090552438c7b0",
+    "semantic_hash": "9bab146d747474074d7090552438c7b0"
+  },
+  ".github/workflows/dependabot-auto-merge.yml": {
+    "mtime": 1784572434.2019103,
+    "ast_hash": "eae8d143b88f93f21270df37672ffe95",
+    "semantic_hash": "eae8d143b88f93f21270df37672ffe95"
+  },
+  ".github/workflows/publish-mcp-registry.yml": {
+    "mtime": 1784572434.2069778,
+    "ast_hash": "ff4c07906d4777dcea4c3b151479dd56",
+    "semantic_hash": "ff4c07906d4777dcea4c3b151479dd56"
+  },
+  ".github/workflows/publish.yml": {
+    "mtime": 1784572434.2080853,
+    "ast_hash": "5c9def8cd03e7abbcb4685be13b36d4e",
+    "semantic_hash": "5c9def8cd03e7abbcb4685be13b36d4e"
+  },
+  ".github/workflows/welcome.yml": {
+    "mtime": 1784572434.2080853,
+    "ast_hash": "a199b62bfc39372ea3384fe202b6ed8b",
+    "semantic_hash": "a199b62bfc39372ea3384fe202b6ed8b"
+  },
+  ".pre-commit-config.yaml": {
+    "mtime": 1784572434.2100942,
+    "ast_hash": "47fbf0bbbd3679e7bf7851f912e59476",
+    "semantic_hash": "47fbf0bbbd3679e7bf7851f912e59476"
+  },
+  "CHANGELOG.md": {
+    "mtime": 1784574395.0920177,
+    "ast_hash": "bca759fd4918fe8ee52e0a5d160ba8d1",
+    "semantic_hash": "bca759fd4918fe8ee52e0a5d160ba8d1"
+  },
+  "CONTRIBUTING.md": {
+    "mtime": 1784572434.211094,
+    "ast_hash": "4a32c73c7d418ba1ce686eedf1a0f037",
+    "semantic_hash": "4a32c73c7d418ba1ce686eedf1a0f037"
+  },
+  "README.md": {
+    "mtime": 1784573840.2791069,
+    "ast_hash": "b42b00c9f632eb170fe79ffa62f4e53f",
+    "semantic_hash": "b42b00c9f632eb170fe79ffa62f4e53f"
+  },
+  "SECURITY.md": {
+    "mtime": 1784572434.2166119,
+    "ast_hash": "d906aeb346099b58ec35182c932c8b5b",
+    "semantic_hash": "d906aeb346099b58ec35182c932c8b5b"
+  },
+  "docs/PESQUISA.md": {
+    "mtime": 1784572434.2197914,
+    "ast_hash": "8e0458e31b731763e0d384fadfc48bbb",
+    "semantic_hash": "8e0458e31b731763e0d384fadfc48bbb"
+  },
+  "docs/PLANO-E2E.md": {
+    "mtime": 1784572434.220781,
+    "ast_hash": "4b627b9dff81585e87e3a745bee83bf3",
+    "semantic_hash": "4b627b9dff81585e87e3a745bee83bf3"
+  },
+  "docs/arquitetura/README.md": {
+    "mtime": 1784573969.232508,
+    "ast_hash": "948ba3aef8d075fc73bc66e7d48bfe43",
+    "semantic_hash": "948ba3aef8d075fc73bc66e7d48bfe43"
+  },
+  "docs/arquitetura/mcp-juridico-arquitetura.html": {
+    "mtime": 1784574021.7227573,
+    "ast_hash": "3246db14025f69f4b39c622f56d6a272",
+    "semantic_hash": "3246db14025f69f4b39c622f56d6a272"
+  },
+  "docs/arquitetura/mcp-juridico-lexml-uml.html": {
+    "mtime": 1784573976.1555223,
+    "ast_hash": "d8b161ca342aee90951df54668714f5d",
+    "semantic_hash": "d8b161ca342aee90951df54668714f5d"
+  },
+  "smithery.yaml": {
+    "mtime": 1784572434.2234416,
+    "ast_hash": "b87260fdf46e6ef7f725c91e9ffdc317",
+    "semantic_hash": "b87260fdf46e6ef7f725c91e9ffdc317"
+  },
+  "assets/banner.svg": {
+    "mtime": 1784572434.2186084,
+    "ast_hash": "f1034ea8fdbfdd9478ccb1d56f4866fe",
+    "semantic_hash": "f1034ea8fdbfdd9478ccb1d56f4866fe"
+  },
+  "assets/logo.svg": {
+    "mtime": 1784572434.2186084,
+    "ast_hash": "1cb6d2cedc36db57a619bd47b4fa1c2a",
+    "semantic_hash": "1cb6d2cedc36db57a619bd47b4fa1c2a"
+  }
+}

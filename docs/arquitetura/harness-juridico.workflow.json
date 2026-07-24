@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "Harness Jurídico Auditável",
+    "subtitle": "Fontes oficiais, RAG neurodiverso, argumentação, contraditório e saídas Visual Law / Word",
+    "output": "docs/arquitetura/harness-juridico.html"
+  },
+  "lanes": [
+    { "id": "advogado", "label": "Advogado e caso" },
+    { "id": "fontes", "label": "Fontes e proveniência" },
+    { "id": "rag", "label": "Recuperação local" },
+    { "id": "harness", "label": "Raciocínio e escrita" },
+    { "id": "gates", "label": "Gates jurídicos" },
+    { "id": "excecoes", "label": "Bloqueios e cautelas", "variant": "exception" },
+    { "id": "saida", "label": "Documento e revisão" }
+  ],
+  "phases": [
+    { "id": "entrada", "label": "Caso + fontes", "fromCol": 0, "toCol": 1 },
+    { "id": "analise", "label": "Recuperar + raciocinar", "fromCol": 2, "toCol": 3, "variant": "emphasis" },
+    { "id": "validar", "label": "Validar", "fromCol": 4, "toCol": 4, "variant": "security" },
+    { "id": "entregar", "label": "Comunicar", "fromCol": 5, "toCol": 5, "variant": "dashed" }
+  ],
+  "groups": [
+    { "id": "originais", "label": "Autoridade primária", "lane": "fontes", "fromCol": 0, "toCol": 1, "variant": "security" },
+    { "id": "cognicao", "label": "Perspectivas explicáveis", "lane": "rag", "fromCol": 2, "toCol": 3, "variant": "emphasis" },
+    { "id": "revisao", "label": "Falha segura", "lane": "excecoes", "fromCol": 4, "toCol": 5, "variant": "security" }
+  ],
+  "mainPath": ["caso", "snapshot", "recuperar", "argumentar", "auditar", "documentar"],
+  "nodes": [
+    { "id": "caso", "lane": "advogado", "col": 0, "type": "external", "label": "Caso", "sublabel": "tese + fatos + prova", "tag": "entrada delimitada" },
+    { "id": "revisao_humana", "lane": "advogado", "col": 5, "type": "security", "label": "Revisão humana", "sublabel": "decisão profissional" },
+
+    { "id": "lexml", "lane": "fontes", "col": 0, "type": "external", "label": "LexML", "sublabel": "descoberta + URN" },
+    { "id": "snapshot", "lane": "fontes", "col": 1, "type": "cloud", "label": "Fonte oficial", "sublabel": "Planalto + MTE", "tag": "URL + 2 hashes" },
+    { "id": "recuperar", "lane": "rag", "col": 2, "type": "database", "label": "Corpus SQLite", "sublabel": "artigos + itens NR", "tag": "tempo + espaço" },
+    { "id": "neuro", "lane": "rag", "col": 3, "type": "backend", "label": "Ensemble 4x", "sublabel": "contexto + literal + prova + sistema" },
+
+    { "id": "doutrina", "lane": "harness", "col": 0, "type": "external", "label": "Livros", "sublabel": "método, nunca lei" },
+    { "id": "argumentar", "lane": "harness", "col": 2, "type": "backend", "label": "Harness", "sublabel": "regra + aplicação", "tag": "8 etapas" },
+    { "id": "contraditorio", "lane": "harness", "col": 4, "type": "messagebus", "label": "Contraditório", "sublabel": "tese adversa + exceções" },
+
+    { "id": "auditar", "lane": "gates", "col": 4, "type": "security", "label": "Auditoria", "sublabel": "prova + fonte + vigência", "tag": "fail closed" },
+
+    { "id": "bloqueio", "lane": "excecoes", "col": 4, "type": "security", "label": "Bloquear", "sublabel": "lacuna material" },
+    { "id": "cautela", "lane": "excecoes", "col": 5, "type": "messagebus", "label": "Cautela", "sublabel": "sem histórico / precedente" },
+
+    { "id": "documentar", "lane": "saida", "col": 5, "type": "frontend", "label": "Visual + Word", "sublabel": "fontes clicáveis", "tag": "não protocolar", "width": 104 }
+  ],
+  "edges": [
+    { "from": "caso", "to": "snapshot", "variant": "emphasis", "fromSide": "bottom", "toSide": "top", "route": "drop" },
+    { "from": "lexml", "to": "snapshot", "variant": "default" },
+    { "from": "snapshot", "to": "recuperar", "variant": "emphasis", "fromSide": "bottom", "toSide": "top", "route": "drop" },
+    { "from": "recuperar", "to": "neuro", "variant": "dashed", "role": "branch" },
+    { "from": "recuperar", "to": "argumentar", "variant": "emphasis", "fromSide": "bottom", "toSide": "top", "route": "drop" },
+    { "from": "doutrina", "to": "argumentar", "label": "método", "variant": "dashed" },
+    { "from": "argumentar", "to": "contraditorio", "variant": "default" },
+    { "from": "argumentar", "to": "auditar", "variant": "emphasis", "fromSide": "bottom", "toSide": "top", "route": "drop" },
+    { "from": "contraditorio", "to": "auditar", "variant": "security", "fromSide": "bottom", "toSide": "top", "route": "drop" },
+    { "from": "auditar", "to": "documentar", "variant": "emphasis", "fromSide": "right", "toSide": "right", "route": "outside-right", "width": 1.2 },
+    { "from": "auditar", "to": "bloqueio", "variant": "security", "role": "error", "fromSide": "bottom", "toSide": "top", "route": "drop" },
+    { "from": "bloqueio", "to": "cautela", "variant": "dashed", "role": "branch" },
+    { "from": "documentar", "to": "revisao_humana", "label": "decidir", "variant": "security", "role": "return", "fromSide": "right", "toSide": "right", "route": "outside-right", "width": 1.2 }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Autoridade",
+      "items": [
+        "LexML descobre; a fonte original sustenta",
+        "Cada trecho carrega URL, consulta e SHA-256",
+        "NRs revogadas ficam fora do corpus vigente",
+        "Doutrina orienta o método, não prova a lei"
+      ]
+    },
+    {
+      "dot": "rose",
+      "title": "Gates",
+      "items": [
+        "Fato sem prova bloqueia a conclusão",
+        "Data histórica incompleta gera cautela",
+        "Precedente sem inteiro teor é recusado",
+        "Nenhuma saída nasce pronta para protocolo"
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "Resultados",
+      "items": [
+        "Rascunho argumentativo com regra e aplicação",
+        "Painel de consenso e divergência cognitiva",
+        "Visual Law acessível com modo foco",
+        "DOCX formal com livro de fontes clicáveis"
+      ]
+    }
+  ]
+}

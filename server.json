@@ -1,0 +1,49 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.DeHor-Labs/mcp-juridico-brasil",
+  "title": "MCP Juridico Brasil",
+  "description": "DataJud, DJe, LexML, corpus oficial, escrita auditavel, fontes originais e Visual Law.",
+  "version": "0.4.0",
+  "repository": {
+    "url": "https://github.com/DeHor-Labs/mcp-juridico-brasil",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "mcp-juridico-brasil",
+      "version": "0.4.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "tags": [
+        "juridico",
+        "judicial",
+        "brasil",
+        "brazil",
+        "datajud",
+        "cnj",
+        "processo",
+        "advocacia",
+        "legaltech",
+        "prazo",
+        "intimacao",
+        "monitoramento",
+        "lexml",
+        "legislacao",
+        "automacao",
+        "embedding",
+        "sqlite",
+        "corpus-juridico",
+        "visual-law",
+        "legal-writing"
+      ]
+    }
+  }
+}
